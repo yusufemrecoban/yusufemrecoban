@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="148" viewBox="0 0 790 148" role="img" aria-labelledby="title">
+  <title id="title">Open the PhotoNet project</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="790" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111C2D"/>
+      <stop offset="1" stop-color="#233653"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#C4CDFA" opacity=".25"/>
+    </pattern>
+    <clipPath id="frame"><rect width="790" height="148" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#background)" d="M0 0h790v148H0z"/>
+    <path fill="url(#dots)" d="M486 0h304v148H486z"/>
+    <g fill="none" stroke="#526489" stroke-width="1.2">
+      <path d="m481 148 167-96m-90 96L760 31M634 148l156-90M706 148l84-48"/>
+      <path d="m554 93 96 55m-60-82 141 82"/>
+    </g>
+    <g transform="translate(555 9)" stroke-linejoin="round">
+      <g transform="translate(62 38) rotate(8)">
+        <rect width="96" height="63" rx="7" fill="#273D65" stroke="#8294C8" stroke-width="1.4"/>
+        <path d="m8 52 24-26 14 14 17-19 24 31z" fill="#8B9DD0"/>
+        <circle cx="44" cy="18" r="5" fill="#E0BD8F"/>
+      </g>
+      <g transform="rotate(-9 40 61)">
+        <rect x="12" width="66" height="128" rx="12" fill="#222D4C" stroke="#A9BBED" stroke-width="1.8"/>
+        <rect x="18" y="15" width="54" height="91" rx="5" fill="#55699B"/>
+        <rect x="22" y="21" width="46" height="34" rx="3" fill="#7E91CB"/>
+        <path d="m24 51 13-15 8 9 8-11 13 17z" fill="#D5DEFF"/>
+        <circle cx="46" cy="30" r="4" fill="#FFE4A9"/>
+        <rect x="22" y="60" width="21" height="16" rx="2" fill="#9BB0DB"/>
+        <rect x="47" y="60" width="21" height="16" rx="2" fill="#C0ACD7"/>
+        <path d="M24 84h40m-40 9h29M38 8h14m-16 109h18" fill="none" stroke="#B8C4EB" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+    <path d="M32 43h31" stroke="#B6C5FF" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="30" y="95" fill="#F5FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="-1.2">PhotoNet</text>
+    <circle cx="752" cy="37" r="18" fill="#192742" stroke="#A4B6F5" stroke-width="1.5"/>
+    <path d="M746 43l12-12m-8 0h8v8" fill="none" stroke="#E2E8FF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x=".75" y=".75" width="788.5" height="146.5" rx="16.25" fill="none" stroke="#657592" stroke-width="1.5"/>
+</svg>
